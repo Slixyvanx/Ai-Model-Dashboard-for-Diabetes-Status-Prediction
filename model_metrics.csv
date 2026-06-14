@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Logistic Regression,0.86,0.8791,0.9639,0.9195,0.8559
+KNN,0.8425,0.8742,0.9464,0.9089,0.7591
+SVM,0.851,0.8588,0.9819,0.9162,0.7769
